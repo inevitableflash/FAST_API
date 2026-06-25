@@ -1,0 +1,1 @@
+fastapi pydantic uvicorn langchain_text_splitters pypdf python-multipart 
